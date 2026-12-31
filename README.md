@@ -1,1 +1,1 @@
-https://ainzly.github.io/TestLang/
+gago
